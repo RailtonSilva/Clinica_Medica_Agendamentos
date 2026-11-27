@@ -2,6 +2,13 @@
 
 Projeto de testes com pytest, FastAPI e GitHub Actions.
 
+## Integrantes
+
+| Nome |
+|---|
+| Railton da Silva Maranhão |
+| Nicolas Andrade de Albuquerque |
+
 ## Regras de negócio (`src/regras.py`)
 
 | Função | Regra |
