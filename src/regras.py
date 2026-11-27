@@ -45,7 +45,7 @@ def validar_idade(idade: int) -> int:
     """A idade deve estar entre 0 e 120 anos."""
     if idade < 0:
         raise ValueError("Idade não pode ser negativa")
-    if idade > 12:
+    if idade > 120:
         raise ValueError("Idade não pode ser maior que 120")
 
     return idade
